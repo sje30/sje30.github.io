@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - talks/
   
 website:
   title: "Stephen J Eglen"
